@@ -267,38 +267,78 @@
     {
       "id": 19,
       "title": "PT Java Tour Haromain",
-      "link": "https://www.javatourumrohhaji.id/",
+      "link": "https://javatourharomain.com/",
       "description": "A modern, responsive multi-page Umrah and Hajj travel agency web application for PT Java Tour Haromain (Wonosobo). Built with Vue 3, Vite, Tailwind CSS, Pinia, and a PHP backend API, featuring curated Umrah & Hajj Plus package catalogs, departure schedules, hotel & facility details, official Kemenag RI PPIU licensing information, consultation forms with Zod validation, and an admin management panel.",
-      "stacks": ["Vue.js", "Tailwind", "Pinia", "Vue Router", "PHP", "Vitest", "Zod"],
+      "stacks": [
+        "Vue.js",
+        "Tailwind",
+        "Pinia",
+        "Vue Router",
+        "PHP",
+        "Vitest",
+        "Zod"
+      ],
       "image": "/img/project/javatour/1.webp",
-      "images": ["/img/project/javatour/1.webp"]
+      "images": [
+        "/img/project/javatour/1.webp",
+        "/img/project/javatour/2.webp",
+        "/img/project/javatour/3.webp",
+        "/img/project/javatour/4.webp",
+        "/img/project/javatour/5.webp"
+      ]
     },
     {
       "id": 20,
       "title": "PT Fatra Wisata Haramain",
-      "link": "https://www.fatrawisataharamain.id/",
+      "link": "https://romanitraveljogja.com/",
       "description": "A modern, responsive multi-page Umrah and Hajj travel agency web application for PT Fatra Wisata Haramain (Yogyakarta). Built with Vue 3, Vite, Tailwind CSS, Pinia, and Vue Router, featuring regular and plus Umrah package catalogs, special Hajj programs, an interactive gallery, official PPIU & Nusuk licensing details, and consultation forms with client-side Zod validation.",
       "stacks": ["Vue.js", "Tailwind", "Pinia", "Vue Router", "Vitest", "Zod"],
       "image": "/img/project/romani/1.webp",
-      "images": ["/img/project/romani/1.webp"]
+      "images": [
+        "/img/project/romani/1.webp",
+        "/img/project/romani/2.webp",
+        "/img/project/romani/3.webp",
+        "/img/project/romani/4.webp",
+        "/img/project/romani/5.webp"
+      ]
     },
     {
       "id": 21,
       "title": "PT. AMM JAYA GROUP",
-      "link": "https://ammjayagroup.id/",
+      "link": "https://ammjayagroup.com/",
       "description": "A modern, responsive multi-page Umrah and Hajj travel portal for PT. AMM JAYA GROUP (PT. Ahlul Makkah Madinah, Pamekasan). Built with Vue 3, Vite, Tailwind CSS, Pinia, and a PHP backend API, featuring curated Umrah & Hajj package catalogs, service breakdowns, official SK PPIU credentials, consultation forms with Zod validation, and an authenticated admin dashboard.",
-      "stacks": ["Vue.js", "Tailwind", "Pinia", "Vue Router", "PHP", "Vitest", "Zod"],
+      "stacks": [
+        "Vue.js",
+        "Tailwind",
+        "Pinia",
+        "Vue Router",
+        "PHP",
+        "Vitest",
+        "Zod"
+      ],
       "image": "/img/project/amma-jaya/1.webp",
-      "images": ["/img/project/amma-jaya/1.webp"]
+      "images": [
+        "/img/project/amma-jaya/1.webp",
+        "/img/project/amma-jaya/2.webp",
+        "/img/project/amma-jaya/3.webp",
+        "/img/project/amma-jaya/4.webp",
+        "/img/project/amma-jaya/5.webp"
+      ]
     },
     {
       "id": 22,
       "title": "PT. Athmar Bakti Selaparang",
-      "link": "",
+      "link": "https://bersamaathmar.com/",
       "description": "A corporate website and custom Content Management System (CMS) for PT. Athmar Bakti Selaparang (Athmar Consulting), a consulting firm specializing in audit & accounting, tax compliance, business legality, and Hajj & Umrah agency licensing. Built with Laravel, Blade, Tailwind CSS, and MySQL, featuring a lightweight public site, a Tabler-based admin panel with role-based access control, activity logging, and WebP image optimization.",
       "stacks": ["Laravel", "Tailwind", "Blade", "MySQL"],
       "image": "/img/project/athmar/1.webp",
-      "images": ["/img/project/athmar/1.webp"]
+      "images": [
+        "/img/project/athmar/1.webp",
+        "/img/project/athmar/2.webp",
+        "/img/project/athmar/3.webp",
+        "/img/project/athmar/4.webp",
+        "/img/project/athmar/5.webp"
+      ]
     },
     {
       "id": 23,
@@ -306,8 +346,14 @@
       "link": "https://azzamkhalifbaitullah.com/",
       "description": "A public website and internal Pilgrim Information System (SIJ) & CMS for PT. Azzam Khalif Baitullah, an Umrah and Hajj travel agency. Built as a Laravel, Inertia.js, and Vue 3 monolith with Blade public pages, online pilgrim registration protected by Cloudflare Turnstile, registration status tracking, granular role-based access control for Syiar Team referrals, private document streaming, and PDF registration proof generation.",
       "stacks": ["Laravel", "Vue.js", "Inertia.js", "Tailwind", "MySQL"],
-      "image": "/img/project/azzam-khalif-baitullah/1.webp",
-      "images": ["/img/project/azzam-khalif-baitullah/1.webp"]
+      "image": "/img/project/azzam/1.webp",
+      "images": [
+        "/img/project/azzam/1.webp",
+        "/img/project/azzam/2.webp",
+        "/img/project/azzam/3.webp",
+        "/img/project/azzam/4.webp",
+        "/img/project/azzam/5.webp"
+      ]
     }
   ]
 }
