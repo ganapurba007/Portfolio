@@ -172,6 +172,7 @@ onBeforeUnmount(() => {
 
         <!-- Direct Live Link -->
         <a
+          v-if="project.link"
           :href="project.link"
           target="_blank"
           rel="noopener noreferrer"
@@ -338,6 +339,7 @@ onBeforeUnmount(() => {
               </button>
 
               <a
+                v-if="project.link"
                 :href="project.link"
                 target="_blank"
                 rel="noopener noreferrer"
